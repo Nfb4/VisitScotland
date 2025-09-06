@@ -1,0 +1,12 @@
+{
+    "id": 1,
+    "title": Hotel,
+    "description": Hotel in Glasgow Central,
+    "category": ACCOMMODATION,
+    "image": "https://digital.ihg.com/is/image/ihg/voco-glasgow-6723092264-16x9",
+    "date": "07-09-2025",
+    "json": "{
+        "address": "187 George St, Glasgow G1 1YU",
+        "amenities": "gym, pool, meeting rooms"
+    }"
+}

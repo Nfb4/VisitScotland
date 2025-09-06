@@ -1,0 +1,12 @@
+{
+    "id": 2,
+    "title": parade,
+    "description": St Andrews Day Parade,
+    "category": EVENT,
+    "image": "https://blog.hope-education.co.uk/wp-content/uploads/2022/11/shutterstock_1858951588.jpg",
+    "date": "30-11-2025",
+    "json": "{
+        "address": "4 South Street, St Andrews, KY16 9QJ",
+        "features": "Pipe Band, Food Stalls"
+    }"
+}

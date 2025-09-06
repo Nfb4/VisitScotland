@@ -4,9 +4,11 @@ import java.util.UUID;
 
 public class User {
 
-    String id;
+    UUID id;
 
-    public User() {
-        this.id = UUID.randomUUID().toString();
+    public User(String id) {
+        this.id = UUID.fromString(id);
     }
+
+
 }
