@@ -1,14 +1,10 @@
 package com.interview.challenge;
 
 import org.json.JSONObject;
-import org.springframework.cglib.core.Local;
 import org.springframework.web.bind.annotation.*;
-import org.springframework.web.bind.annotation.RequestBody;
 
-import java.text.DateFormat;
 import java.time.LocalDate;
 import java.time.format.DateTimeFormatter;
-import java.util.Date;
 
 @RestController
 public class WishlistController {
@@ -37,7 +33,7 @@ public class WishlistController {
         this.wishlistService.createWishlist(id);
     }
 
-    @PostMapping("/wishlist/addItem/{id}")
+    @PutMapping("/wishlist/addItem/{id}")
     public void addItem(@PathVariable String id, @RequestParam String itemId,
                             @RequestParam String title, @RequestParam String description,
                             @RequestParam String category, @RequestParam String image, @RequestParam String date,
@@ -50,7 +46,7 @@ public class WishlistController {
         this.wishlistService.addItem(id, item);
     }
 
-    @PostMapping("/wishlist/removeItem/{id}")
+    @PutMapping("/wishlist/removeItem/{id}")
     public void removeItem(@PathVariable String id, @RequestParam String itemId) {
 
         this.wishlistService.removeItem(id, itemId);
