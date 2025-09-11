@@ -37,7 +37,7 @@ public class WishlistController {
     public void addItem(@PathVariable String id, @RequestParam String itemId,
                             @RequestParam String title, @RequestParam String description,
                             @RequestParam String category, @RequestParam String image, @RequestParam String date,
-                            @RequestParam String json) {
+                            @RequestParam String json) throws Exception {
         DateTimeFormatter formatter = DateTimeFormatter.ofPattern("dd-MM-yyyy");
 
         Item item = new Item(itemId, title, description, Category.valueOf(category),

@@ -1,6 +1,5 @@
 package com.interview.challenge;
 
-import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
 import java.util.HashMap;
@@ -43,9 +42,14 @@ public class WishlistService {
         map.remove(user);
     }
 
-    public void addItem(String id, Item item){
+    public void addItem(String id, Item item) throws Exception {
         User user = users.get(id);
         WishList wl = map.get(user);
+        for(Item i : wl.getItems()){
+            if(i.id.equals(item.id)){
+                throw new Exception("Item with this id already in list");
+            }
+        }
         wl.items.add(item);
     }
 
